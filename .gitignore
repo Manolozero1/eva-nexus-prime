@@ -1,0 +1,73 @@
+# ============================================================
+#  EVA-NEXUS PRIME — .gitignore
+#  CRÍTICO: estos archivos NUNCA deben subirse a GitHub
+# ============================================================
+
+# Credenciales y configuración privada
+.env
+*.env
+.env.local
+.env.production
+
+# Base de datos con memoria privada de EVA
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Tokens y claves de Google
+token.json
+credentials.json
+client_secret*.json
+service_account*.json
+*.pem
+*.key
+
+# Entorno virtual Python
+.venv/
+venv/
+env/
+ENV/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Archivos de trabajo y temporales
+*.log
+logs/
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Workspaces de agentes (datos privados)
+aider_workspace/
+ruflo_workspace/
+openclaw_workspace/
+code_projects/
+
+# Capturas y media
+media/
+screenshots/
+
+# Modelos locales de Whisper/Embeddings
+models/
+*.bin
+*.safetensors
+*.pt
+
+# IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Distribución Python
+dist/
+build/
+*.egg-info/

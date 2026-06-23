@@ -1,0 +1,46 @@
+Creative Commons Attribution-NonCommercial 4.0 International License
+
+Copyright (c) 2024-2026 Manuel Alejandro Ortega Blanco
+Mérida, Yucatán, México
+
+EVA-NEXUS PRIME y NEXUS-GOV son obras originales de autoría de
+Manuel Alejandro Ortega Blanco, desarrolladas de forma independiente
+entre 2024 y 2026 y presentadas en el Global South AI Safety Hackathon
+(Apart Research × AI Safety México, Mérida, 19-21 Junio 2026).
+
+─────────────────────────────────────────────────────────────────────
+
+Usted es libre de:
+
+  COMPARTIR — copiar y redistribuir el material en cualquier medio o formato
+  ADAPTAR  — remezclar, transformar y construir a partir del material
+
+Bajo los siguientes términos:
+
+  ATRIBUCIÓN — Debe dar crédito apropiado a Manuel Alejandro Ortega Blanco,
+  proporcionar un enlace a la licencia e indicar si se han realizado cambios.
+  Debe hacerlo de manera razonable, pero no de forma que sugiera que el
+  licenciante lo respalda a usted o al uso que hace del material.
+
+  NO COMERCIAL — No puede utilizar el material con fines comerciales sin
+  autorización expresa y por escrito del autor.
+
+  SIN RESTRICCIONES ADICIONALES — No puede aplicar términos legales ni medidas
+  tecnológicas que restrinjan legalmente a otros de hacer cualquier cosa que
+  la licencia permita.
+
+─────────────────────────────────────────────────────────────────────
+
+Para uso comercial, licencias empresariales o consultas:
+Contactar al autor directamente a través de GitHub.
+
+Texto completo de la licencia:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+─────────────────────────────────────────────────────────────────────
+
+AVISO: El código fuente de este repositorio representa la arquitectura
+pública de EVA-NEXUS PRIME. La base de datos SQLite con la memoria
+acumulada, el modelo de usuario personalizado y los datos de historial
+NO forman parte de esta distribución y permanecen como propiedad
+privada del autor.
